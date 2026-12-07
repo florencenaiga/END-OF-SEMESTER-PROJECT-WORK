@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>routes &amp; fares - sky star transport company</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!---developed by: NAIGA FLORENCE/ REG NO: 2026-B291-21988-->
+<body>
+  <header class="top-bar">
+<div class="brand-name" class="logo">
+<img src="images.png" alt="sky star transport logo" width="160">
+    <span class="site-title">SKY STAR TRANSPORT COMPANY</span>
+    </div>
+<nav aria-label="primary navigation">
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="routes.html">Routes &amp; Rares </a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+  </header>  
+
+  <main>
+    <h1>Daily Routes &amp; Depature schedule</h1>
+    <section class="interactive-box">
+        <h2>Filter Departures by Time</h2>
+        <BUtton type="button" class="btn-filter" onclick="filterschedule ('all')"> All departures</BUtton>
+       <BUtton type="button" class="btn-filter" onclick="filterschedule ('morning')">Morning Departures</BUtton>
+       <BUtton type="button" class="btn-filter" onclick="filterschedule ('evening')">Afternoon /Night</BUtton>
+       <p id="filter-status">showing all daily routes.</p>
+
+       <table>
+        <thead>
+            <tr>
+                <th>route</th>
+                <th>depature</th>
+                <th>shift</th>
+                <th>fare</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr data-time="morning">
+                <td>Kampala-Mbarara</td>
+                <td>7:00 AM</td>
+                <td>morning</td>
+                <td>40000</td>
+            </tr>
+            <tr data-time="evening">
+                <td>Kampala-Mbarara</td>
+                <td>2:00 PM</td>
+                <td>Afternoon</td>
+                <td>40000</td>
+            </tr>
+            <tr data-time="morning">
+                <td>kampala-Fortportal</td>
+                <td>8:00 AM</td>
+                <td>Morning</td>
+                <td>45000</td>
+            </tr>
+            <tr data-time="evening">
+                <td>kampala-kabale</td>
+                <td>8:00 PM</td>
+                <td>evening</td>
+                <td>50000</td>
+            </tr>
+            <tr data-time="morning">
+                <td>kampala-mbale</td>
+                <td>6:30 AM</td>
+                <td>Morning</td>
+                <td>25000</td>
+            </tr>
+        </tbody>
+       </table>
+    </section>
+     
+    <section class="tool-box">
+        <h2>Ticket Fair Estimator</h2>
+        <p>Choose a destination and passenger count. Groups of 5 or more receive a 10% discount.</p>
+        <label for="destination">destination route:</label>
+        <select id="destination">
+            <option value="mbarara">Kampala-Mbarara(UGX 40000) </option>
+            <option value="fortportal">kampala-Fortportal (UGX 45000 )</option>
+            <option value="kabale">kampala-kabale (UGX 50000)</option>
+            <option value="mbale">kampala-mbale (UGX 25000)</option>
+        </select>
+
+        <label for="passengers">Number of Passengers:</label>
+        <input type="number" id="passengers" value="1" max="50">
+
+        <button type="button" id="calc-btn" class="action-btn" onclick="calculatefare()">calculate total</button>
+        <p id="total-fare" class="fare-output"></p>
+    </section>
+  </main>
+
+  <footer class="bottom-bar">
+    <P>&copy; 2026 Sky Star Transport company. All rights reserved.</P>
+    <p>Designed and Built by Naiga Florence | Reg no: 2026-B291-21988, junior Web Developer at Florence Web Studio.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
